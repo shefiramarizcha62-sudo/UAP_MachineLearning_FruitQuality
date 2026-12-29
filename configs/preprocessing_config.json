@@ -1,0 +1,31 @@
+{
+  "image_size": [
+    224,
+    224
+  ],
+  "color_mode": "RGB",
+  "input_pixel_range_before_model_preprocessing": [
+    0,
+    255
+  ],
+  "class_mapping": {
+    "Fresh": 0,
+    "Rotten": 1,
+    "Formalin-mixed": 2
+  },
+  "split_ratio": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "undersampling": false,
+  "resize": "applied_during_model_training",
+  "normalization": "model_specific",
+  "training_augmentation": {
+    "method": "online_augmentation",
+    "training_only": true,
+    "validation": false,
+    "test": false
+  },
+  "seed": 42
+}

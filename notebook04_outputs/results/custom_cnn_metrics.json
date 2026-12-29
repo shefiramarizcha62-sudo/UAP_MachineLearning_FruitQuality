@@ -1,0 +1,8 @@
+{
+    "model": "Custom CNN",
+    "accuracy": 0.7153284671532847,
+    "precision_macro": 0.7876252338567662,
+    "recall_macro": 0.7264668360895308,
+    "f1_macro": 0.7218050508340915,
+    "total_test_images": 1507
+}

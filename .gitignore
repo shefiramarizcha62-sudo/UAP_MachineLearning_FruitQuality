@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Dataset: hanya data/test yang masuk
+data/*
+!data/test/
+!data/test/**
+
+
+# Dataset ZIP besar
+data/Original Image.zip
+notebook01_vscode_outputs.zip
+
+# Export ZIP besar
+resnet50_export.zip
+
+# Temporary files
+temp/
+
+# IDE dan secrets
+.vscode/
+.streamlit/secrets.toml

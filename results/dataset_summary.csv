@@ -1,0 +1,19 @@
+Parameter,Value
+Dataset Name,FruitVision Mendeley Data V2 - Original Images
+Total Labeled Images Before Cleaning,10154
+Valid Images,10154
+Corrupted Images,0
+Exact Duplicates Removed,109
+Conflicting Duplicate Groups Removed,0
+Final Unique Images,10045
+Number of Classes,3
+Number of Fruit Types,5
+Image Format,JPEG
+Color Mode,RGB
+Average Image Width,1096.16
+Average Image Height,1252.11
+Minimum Image Width,633
+Minimum Image Height,718
+Maximum Image Width,4160
+Maximum Image Height,4472
+Random Seed,42

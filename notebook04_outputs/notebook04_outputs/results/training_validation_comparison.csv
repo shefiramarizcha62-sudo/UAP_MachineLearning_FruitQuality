@@ -1,0 +1,5 @@
+Model,Total Epochs,Final Train Accuracy,Final Val Accuracy,Final Train Loss,Final Val Loss,Best Val Accuracy,Lowest Val Loss,Best Val Accuracy Epoch,Lowest Val Loss Epoch
+Custom CNN,10,0.8265,0.7658,0.4129,0.6625,0.7658,0.6163,10,9
+MobileNetV2,15,0.9074,0.9025,0.2231,0.2439,0.9025,0.2439,15,15
+ResNet50,15,0.9498,0.9303,0.1252,0.2018,0.9376,0.1662,14,14
+EfficientNetB0,11,0.8812,0.8427,0.2739,0.3286,0.8467,0.3286,10,11

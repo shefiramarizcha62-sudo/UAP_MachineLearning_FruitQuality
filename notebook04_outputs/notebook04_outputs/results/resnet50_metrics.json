@@ -1,0 +1,8 @@
+{
+    "model": "ResNet50",
+    "accuracy": 0.9256801592568016,
+    "precision_macro": 0.9268129534582771,
+    "recall_macro": 0.9258125323560312,
+    "f1_macro": 0.9261319279429313,
+    "total_test_images": 1507
+}

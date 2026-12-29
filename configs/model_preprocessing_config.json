@@ -1,0 +1,51 @@
+{
+    "image_size": [
+        224,
+        224
+    ],
+    "color_mode": "RGB",
+    "class_names": [
+        "Fresh",
+        "Rotten",
+        "Formalin-mixed"
+    ],
+    "models": {
+        "custom_cnn": {
+            "normalization": "divide_by_255",
+            "pixel_range": [
+                0,
+                1
+            ]
+        },
+        "mobilenetv2": {
+            "normalization": "mobilenet_v2_preprocess_input",
+            "pixel_range": [
+                -1,
+                1
+            ]
+        },
+        "resnet50": {
+            "normalization": "resnet50_preprocess_input",
+            "pixel_range": "model_specific"
+        },
+        "efficientnetb0": {
+            "normalization": "none",
+            "pixel_range": [
+                0,
+                255
+            ]
+        }
+    },
+    "augmentation": {
+        "method": [
+            "RandomFlip",
+            "RandomRotation",
+            "RandomZoom",
+            "RandomTranslation",
+            "RandomContrast"
+        ],
+        "training_only": true,
+        "validation": false,
+        "test": false
+    }
+}

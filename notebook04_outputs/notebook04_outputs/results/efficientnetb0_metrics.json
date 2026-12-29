@@ -1,0 +1,7 @@
+{
+    "model": "EfficientNetB0",
+    "accuracy": 0.8414067684140677,
+    "precision_macro": 0.844405963912814,
+    "recall_macro": 0.8498020353892959,
+    "f1_macro": 0.843286066200839
+}

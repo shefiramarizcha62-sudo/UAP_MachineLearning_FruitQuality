@@ -1,0 +1,20 @@
+{
+  "dataset_name": "FruitVision Mendeley Data V2 - Original Images",
+  "total_valid_unique_images": 10045,
+  "num_classes": 3,
+  "classes": {
+    "Fresh": 3782,
+    "Rotten": 3151,
+    "Formalin-mixed": 3112
+  },
+  "fruit_types": [
+    "Apple",
+    "Banana",
+    "Grape",
+    "Mango",
+    "Orange"
+  ],
+  "corrupted_images_removed": 0,
+  "exact_duplicates_removed": 109,
+  "random_seed": 42
+}
